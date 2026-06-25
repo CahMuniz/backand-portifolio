@@ -1,0 +1,16 @@
+# Arquivos de configuração de IDEs
+.idea/
+*.iml
+.vscode/settings.json
+.classpath
+.project
+.settings/
+
+# Possível arquivo de configuração local com credenciais reais —
+# crie este arquivo na sua máquina se quiser sobrescrever valores
+# do application.properties sem expor segredos no repositório.
+application-local.properties
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

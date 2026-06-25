@@ -1,0 +1,12 @@
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\config\CorsConfig.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\controller\ComentarioController.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\controller\ProjetoController.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\exception\GlobalExceptionHandler.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\exception\RecursoNaoEncontradoException.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\model\Comentario.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\model\Projeto.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\PortfolioApplication.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\repository\ComentarioRepository.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\repository\ProjetoRepository.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\service\ComentarioService.java
+C:\Users\anamu\Videos\portfolio-ana-carolina\portfolio-ana-carolina\backend\src\main\java\com\anacarolina\portfolio\service\ProjetoService.java
