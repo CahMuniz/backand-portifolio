@@ -20,7 +20,7 @@ import org.springframework.stereotype.Repository;
  */
 @Repository
 public interface ComentarioRepository extends JpaRepository<Comentario, Long> {
-    // Se no futuro for necessário, por exemplo, buscar comentários
+    // No futuro terá, buscar comentários
     // por nome, basta declarar o método e o Spring cria a consulta
     // automaticamente a partir do nome do método, por exemplo:
     //

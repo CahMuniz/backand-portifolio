@@ -1,0 +1,12 @@
+com\anacarolina\portfolio\controller\ProjetoController.class
+com\anacarolina\portfolio\model\Projeto.class
+com\anacarolina\portfolio\service\ProjetoService.class
+com\anacarolina\portfolio\repository\ComentarioRepository.class
+com\anacarolina\portfolio\exception\GlobalExceptionHandler.class
+com\anacarolina\portfolio\service\ComentarioService.class
+com\anacarolina\portfolio\controller\ComentarioController.class
+com\anacarolina\portfolio\model\Comentario.class
+com\anacarolina\portfolio\exception\RecursoNaoEncontradoException.class
+com\anacarolina\portfolio\config\CorsConfig.class
+com\anacarolina\portfolio\repository\ProjetoRepository.class
+com\anacarolina\portfolio\PortfolioApplication.class

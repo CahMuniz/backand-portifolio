@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 /**
  * Classe principal da aplicação.
  *
- * Passo a passo do que acontece quando você executa este arquivo
+ * Passo a passo.
  * (botão "Run" no VSCode/IntelliJ, ou comando "mvn spring-boot:run"):
  *   1) O Spring Boot lê as configurações em application.properties;
  *   2) Conecta-se ao banco de dados MySQL configurado;
